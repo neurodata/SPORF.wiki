@@ -1,0 +1,1 @@
+Use the pre-built [docker](https://hub.docker.com/r/neurodata/rerf) or [gigantum](https://gigantum.com/neurodata/sporf-demo) projects.
